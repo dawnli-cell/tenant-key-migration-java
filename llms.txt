@@ -1,0 +1,19 @@
+# tenant-key-migration-java
+
+> A Java service example for scoped game tenant keys and coordinated user offboarding.
+
+## What this repository proves
+
+User outcome: Shows one scoped key governing tenant account controls and its user credential.
+Use case: game tenant credential migration
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: auth.user.create, account.keys.create, account.budget.set, account.keys.rotate, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/tenantkeys/TenantPolicyTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
